@@ -1,5 +1,5 @@
 # 💫 About Me:
-working on projects that make real world impact
+working on Ai and LLM infrastructure
 
 (https://aethertasium.vercel.app/)
 
